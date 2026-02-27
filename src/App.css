@@ -1,0 +1,349 @@
+/* Reset */
+
+#root {
+ width: 100%;
+  }
+
+*{
+box-sizing: border-box;
+ margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #dd2541;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  position: fixed; /* stays at top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 6px 20px rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+
+body {
+  padding-top: 90px;
+}
+
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  color: #fdcedb;
+}
+
+
+.links {
+  list-style: none;
+  display: flex;
+  gap: 45px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #fdced6;
+  font-size: 17px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+  padding-bottom: 5px;
+}
+
+/* Elegant underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  left: 0;
+  bottom: 0;
+  background: white;
+  transition: 0.4s ease;
+  color: #fdced6;
+  text-decoration: none;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+.nav-link,
+.nav-link:link,
+.nav-link:visited,
+.nav-link:hover,
+.nav-link:active {
+    color: #fdced6;
+    text-decoration: none;
+}
+
+/*body*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: url("./assets/retro-brown-man-leather-bag-bright-colorful-summer-park-hanging-leafes.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    font-family: 'Poppins', sans-serif;
+    margin: 80px 0;
+    min-height: 100vh;
+}
+.home {
+    text-align: center;
+   background-color: rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 30px;
+    backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 800px;
+    color: white;
+    font-weight: 400;
+    box-shadow: 0 10px 30px rgba(95, 94, 94, 0.811);
+    margin-top: 190px;
+}
+
+.home h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.home p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.btn1 {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: white;
+    color: #d01d38;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn1:hover {
+    background-color: #d01d38;
+    color: white;
+    transform: scale(1.05);
+}
+/* ===== FOOTER ===== */
+
+.footer {
+    background: #111;
+    color: white;
+    padding: 50px 20px 30px 20px;
+    margin-top: 80px;
+    width: 100% ;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.footer-text {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color: #ccc;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-copy {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.about{
+    text-align: center;
+    background-color:  rgba(255, 255, 255, 0.15);
+    padding: 40px;
+    border-radius: 30px;
+    backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 800px;
+    color: white;
+    font-weight: 400;
+    box-shadow: 0 10px 30px rgba(95, 94, 94, 0.811);
+    margin-top: 190px;
+}
+.about h2 {
+    font-size:50px;
+  }
+
+.btn2{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: white;
+    color: #20e3a8;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.btn2:hover{
+    background-color: #20e3a8;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Collections Page */
+
+.collections {
+  text-align: center;
+  padding: 60px 20px;
+  margin-top: 180px;
+  color: #720316;
+}
+
+.collections h1 {
+  font-size: 70px;
+  margin-bottom: 40px;
+}
+.our {
+  font-size: 70px;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.btn {
+  background: #951428;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #7a0f20;
+}
+.shop {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.shop h1 {
+  margin-bottom: 90px;
+  font-size: 36px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+.product-card {
+  background: rgb(121, 1, 1);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 2px;
+}
+
+.product-card h3 {
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background: #951428;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #7a0f20;
+}
